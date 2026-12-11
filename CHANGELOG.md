@@ -1,4 +1,9 @@
+## 1.2.0
+
+- Added a shorter `code_quality` executable alongside `splendid_code_quality`, and updated usage text and README to use it.
+
 ## 1.1.1
+
 - Fixed cyclomatic complexity not counting `case` branches in switch statements.
 - Added unit tests for each metric analyzer and the HTML report generator.
 - Added `tool/prepare_release.dart` to check version consistency, analysis, tests, and publish readiness before a release.
