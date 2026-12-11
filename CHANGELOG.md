@@ -1,3 +1,7 @@
+## 1.1.1
+- Fixed cyclomatic complexity not counting `case` branches in switch statements.
+- Added unit tests for each metric analyzer and the HTML report generator.
+- Added `tool/prepare_release.dart` to check version consistency, analysis, tests, and publish readiness before a release.
 ## 1.1.0
 
 - Improved HTML report table layout to prevent long file paths from pushing columns off-screen.
