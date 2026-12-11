@@ -4,7 +4,7 @@
 /// up the initial route to the home screen following MVC architecture patterns.
 library;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'l10n/app_localizations.dart';
 import 'screens/home/home_route.dart';
@@ -23,7 +23,7 @@ part 'theme/app_theme.dart';
 /// container.
 class Example extends StatelessWidget {
   /// Creates the root application widget.
-  const Example({super.key});
+  const new({super.key});
 
   /// Builds the widget tree for the root application.
   ///

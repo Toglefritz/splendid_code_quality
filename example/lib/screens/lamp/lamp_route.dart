@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'lamp_controller.dart';
 
@@ -8,7 +8,7 @@ import 'lamp_controller.dart';
 /// through `createState()`.
 class LampRoute extends StatefulWidget {
   /// Creates the lamp route widget.
-  const LampRoute({super.key});
+  const new({super.key});
 
   @override
   State<LampRoute> createState() => LampController();

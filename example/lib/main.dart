@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'app.dart';
 
 /// Application entry point that initializes and runs the Flutter app.

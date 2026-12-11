@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'placeholder_controller.dart';
 
@@ -7,7 +7,7 @@ import 'placeholder_controller.dart';
 /// This view will be replaced with actual UI in future updates.
 class PlaceholderView extends StatelessWidget {
   /// Creates the placeholder view with the required controller.
-  const PlaceholderView(this.state, {super.key});
+  const new(this.state, {super.key});
 
   /// Controller instance that manages state and business logic.
   final PlaceholderController state;

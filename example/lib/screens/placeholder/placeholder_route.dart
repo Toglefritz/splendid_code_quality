@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'placeholder_controller.dart';
 
@@ -7,7 +7,7 @@ import 'placeholder_controller.dart';
 /// This screen will be replaced with actual functionality in future updates.
 class PlaceholderRoute extends StatefulWidget {
   /// Creates the placeholder route widget.
-  const PlaceholderRoute({super.key});
+  const new({super.key});
 
   @override
   State<PlaceholderRoute> createState() => PlaceholderController();

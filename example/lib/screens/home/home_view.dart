@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:material_symbols_icons/material_symbols_icons.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/app_localizations.dart';
 import '../bricks/bricks_route.dart';
@@ -13,7 +13,7 @@ import 'home_controller.dart';
 /// switch between screens.
 class HomeView extends StatelessWidget {
   /// Creates the home view with the required controller.
-  const HomeView(this.state, {super.key});
+  const new(this.state, {super.key});
 
   /// Controller instance that manages navigation state.
   final HomeController state;

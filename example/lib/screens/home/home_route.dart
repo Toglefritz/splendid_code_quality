@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'home_controller.dart';
 
@@ -8,7 +8,7 @@ import 'home_controller.dart';
 /// all main screens through a bottom navigation bar.
 class HomeRoute extends StatefulWidget {
   /// Creates the home route widget.
-  const HomeRoute({super.key});
+  const new({super.key});
 
   @override
   State<HomeRoute> createState() => HomeController();

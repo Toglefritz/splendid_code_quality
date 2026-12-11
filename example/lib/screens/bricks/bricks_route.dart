@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'bricks_controller.dart';
 
@@ -7,7 +7,7 @@ import 'bricks_controller.dart';
 /// This screen demonstrates high cyclomatic complexity for testing the Splendid Code Quality analyzer.
 class BricksRoute extends StatefulWidget {
   /// Creates the bricks route widget.
-  const BricksRoute({super.key});
+  const new({super.key});
 
   @override
   State<BricksRoute> createState() => BricksController();

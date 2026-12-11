@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:material_symbols_icons/material_symbols_icons.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'bricks_controller.dart';
 
@@ -8,7 +8,7 @@ import 'bricks_controller.dart';
 /// Displays a stack of bricks that can be placed by the user.
 class BricksView extends StatelessWidget {
   /// Creates the bricks view with the required controller.
-  const BricksView(this.state, {super.key});
+  const new(this.state, {super.key});
 
   /// Controller instance that manages game state and logic.
   final BricksController state;

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/app_localizations.dart';
 import '../../theme/insets.dart';
@@ -10,7 +10,7 @@ import 'lamp_controller.dart';
 /// view contains no business logic and is purely declarative.
 class LampView extends StatelessWidget {
   /// Creates the lamp view with the required controller.
-  const LampView(this.state, {super.key});
+  const new(this.state, {super.key});
 
   /// Controller instance that manages state and business logic.
   ///

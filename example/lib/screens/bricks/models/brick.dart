@@ -1,9 +1,9 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Represents a single brick in the game.
 class Brick {
   /// Creates a brick with the given position and color.
-  Brick({required this.x, required this.y, required this.color});
+  new({required this.x, required this.y, required this.color});
 
   /// X coordinate of the brick.
   double x;
