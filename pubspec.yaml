@@ -4,6 +4,7 @@ version: 1.1.1
 repository: https://github.com/Toglefritz/splendid_code_quality
 
 executables:
+  code_quality: splendid_code_quality
   splendid_code_quality: splendid_code_quality
 
 environment:
@@ -16,4 +17,4 @@ dependencies:
 
 dev_dependencies:
   test: ^1.25.6
-  very_good_analysis: ^10.1.0
+  very_good_analysis: ^11.1.0

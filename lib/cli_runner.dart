@@ -152,7 +152,7 @@ class CliRunner {
   }
 
   void _printUsage(ArgParser argParser) {
-    print('Usage: dart splendid_code_quality.dart <command> [arguments]');
+    print('Usage: code_quality <command> [arguments]');
     print('');
     print('Available commands:');
     print('  complexity <file|directory>  Analyze cyclomatic complexity');
@@ -167,7 +167,7 @@ class CliRunner {
   }
 
   void _printComplexityUsage() {
-    print('Usage: dart splendid_code_quality.dart complexity <file|directory>');
+    print('Usage: code_quality complexity <file|directory>');
     print('');
     print('Analyzes cyclomatic complexity of Dart source files.');
     print('');
@@ -176,7 +176,7 @@ class CliRunner {
   }
 
   void _printLocUsage() {
-    print('Usage: dart splendid_code_quality.dart loc <file|directory>');
+    print('Usage: code_quality loc <file|directory>');
     print('');
     print('Analyzes lines of code in Dart source files.');
     print('');
@@ -185,7 +185,7 @@ class CliRunner {
   }
 
   void _printCognitiveUsage() {
-    print('Usage: dart splendid_code_quality.dart cognitive <file|directory>');
+    print('Usage: code_quality cognitive <file|directory>');
     print('');
     print('Analyzes cognitive complexity of Dart source files.');
     print('Cognitive complexity measures how difficult code is to understand.');
@@ -195,7 +195,7 @@ class CliRunner {
   }
 
   void _printHalsteadUsage() {
-    print('Usage: dart splendid_code_quality.dart halstead <file|directory>');
+    print('Usage: code_quality halstead <file|directory>');
     print('');
     print('Analyzes Halstead complexity metrics of Dart source files.');
     print('Halstead metrics measure program vocabulary and volume.');
@@ -205,7 +205,7 @@ class CliRunner {
   }
 
   void _printInheritanceUsage() {
-    print('Usage: dart splendid_code_quality.dart inheritance <file|directory>');
+    print('Usage: code_quality inheritance <file|directory>');
     print('');
     print('Analyzes depth of inheritance in Dart source files.');
     print('Measures how many levels deep class hierarchies extend.');
@@ -215,7 +215,7 @@ class CliRunner {
   }
 
   void _printReportUsage() {
-    print('Usage: dart splendid_code_quality.dart report <directory> [options]');
+    print('Usage: code_quality report <directory> [options]');
     print('');
     print('Generates an HTML report with all code quality metrics.');
     print('');

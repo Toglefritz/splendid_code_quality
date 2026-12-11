@@ -26,47 +26,57 @@ Splendid Code Quality generates HTML reports that provide an at-a-glance view of
 
 The report makes it easy to identify which areas of your codebase need attention and track quality improvements over time.
 
+## Installation
+
+Install the tool globally so the `code_quality` command is available from any directory:
+
+```bash
+dart pub global activate splendid_code_quality
+```
+
+Make sure the pub cache's `bin` directory (`~/.pub-cache/bin`) is on your `PATH`. The original `splendid_code_quality` command name also works. Inside a project that depends on the package, you can instead run `dart run splendid_code_quality <command>`.
+
 ## Usage
 
 All commands accept a path to a single Dart file or a directory (analyzed recursively).
 
 ```bash
-dart run splendid_code_quality <command> <file|directory>
+code_quality <command> <file|directory>
 ```
 
 ### Cyclomatic Complexity
 
 ```bash
-dart run splendid_code_quality complexity lib/
-dart run splendid_code_quality complexity lib/src/my_file.dart
+code_quality complexity lib/
+code_quality complexity lib/src/my_file.dart
 ```
 
 ### Cognitive Complexity
 
 ```bash
-dart run splendid_code_quality cognitive lib/
-dart run splendid_code_quality cognitive lib/src/my_file.dart
+code_quality cognitive lib/
+code_quality cognitive lib/src/my_file.dart
 ```
 
 ### Halstead Metrics
 
 ```bash
-dart run splendid_code_quality halstead lib/
-dart run splendid_code_quality halstead lib/src/my_file.dart
+code_quality halstead lib/
+code_quality halstead lib/src/my_file.dart
 ```
 
 ### Depth of Inheritance
 
 ```bash
-dart run splendid_code_quality inheritance lib/
-dart run splendid_code_quality inheritance lib/src/my_file.dart
+code_quality inheritance lib/
+code_quality inheritance lib/src/my_file.dart
 ```
 
 ### Lines of Code
 
 ```bash
-dart run splendid_code_quality loc lib/
-dart run splendid_code_quality loc lib/src/my_file.dart
+code_quality loc lib/
+code_quality loc lib/src/my_file.dart
 ```
 
 ### HTML Report (all metrics)
@@ -74,8 +84,8 @@ dart run splendid_code_quality loc lib/src/my_file.dart
 Generates a combined HTML report covering every metric:
 
 ```bash
-dart run splendid_code_quality report lib/
-dart run splendid_code_quality report lib/ --output my_report.html
+code_quality report lib/
+code_quality report lib/ --output my_report.html
 ```
 
 The output path defaults to `code_quality_report.html`. Use `-o` / `--output` to customize it.
@@ -83,9 +93,9 @@ The output path defaults to `code_quality_report.html`. Use `-o` / `--output` to
 ### Help & Version
 
 ```bash
-dart run splendid_code_quality --help
-dart run splendid_code_quality --version
-dart run splendid_code_quality complexity --help
+code_quality --help
+code_quality --version
+code_quality complexity --help
 ```
 
 ## Supported Quality Metrics
