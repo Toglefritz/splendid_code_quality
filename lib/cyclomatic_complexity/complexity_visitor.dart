@@ -41,6 +41,12 @@ class _ComplexityVisitor extends RecursiveAstVisitor<void> {
   }
 
   @override
+  void visitSwitchPatternCase(SwitchPatternCase node) {
+    complexity++;
+    super.visitSwitchPatternCase(node);
+  }
+
+  @override
   void visitCatchClause(CatchClause node) {
     complexity++;
     super.visitCatchClause(node);
