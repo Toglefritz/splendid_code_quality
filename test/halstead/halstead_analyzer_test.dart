@@ -84,6 +84,65 @@ int f(int a) {
       expect(result.totalOperators, 5);
     });
 
+    group('operators', () {
+      /// Each case is a snippet containing exactly the operators named, as (unique, total) counts.
+      final Map<String, (String, int, int)> cases = <String, (String, int, int)>{
+        'prefix operators': ('bool f(bool a) => !a;', 1, 1),
+        'postfix operators': ('void f(int a) { a++; }', 1, 1),
+        'assignment operators': ('void f(int a) { a = 1; a += 2; }', 2, 2),
+        'method invocations': ('void f() { g(); g(); }', 1, 2),
+        'function expression invocations': ('void f() { g()(); }', 1, 2),
+        'instance creation': ('Object f() => new Object();', 1, 1),
+        'if': ('void f(bool a) { if (a) {} }', 1, 1),
+        'for': ('void f() { for (;;) {} }', 1, 1),
+        'while': ('void f(bool a) { while (a) {} }', 1, 1),
+        'do': ('void f(bool a) { do {} while (a); }', 1, 1),
+        'switch': ('void f(int a) { switch (a) {} }', 1, 1),
+        'return': ('int f() { return 1; }', 1, 1),
+        'break': ('void f() { for (;;) { break; } }', 2, 2),
+        'continue': ('void f() { for (;;) { continue; } }', 2, 2),
+        'throw': ('void f() { throw 1; }', 1, 1),
+        'try and catch': ('void f() { try {} catch (e) {} }', 2, 2),
+        'conditional expression': ('int f(bool a) => a ? 1 : 2;', 1, 1),
+      };
+
+      for (final MapEntry<String, (String, int, int)> entry in cases.entries) {
+        final (String source, int unique, int total) = entry.value;
+
+        /// Verifies the operator counts for one kind of construct.
+        test('counts ${entry.key}', () {
+          final HalsteadResult result = analyzer.analyze(source);
+
+          expect(result.uniqueOperators, unique);
+          expect(result.totalOperators, total);
+        });
+      }
+    });
+
+    group('operands', () {
+      /// Each case is a snippet containing only the operands named, as (unique, total) counts.
+      final Map<String, (String, int, int)> cases = <String, (String, int, int)>{
+        'integer literals': ('void f() { g(1, 1, 2); }', 3, 4),
+        'double literals': ('void f() { g(1.5, 1.5); }', 2, 3),
+        'string literals': ("void f() { g('a', 'b'); }", 3, 3),
+        'boolean literals': ('void f() { g(true, false); }', 3, 3),
+        'null literals': ('void f() { g(null, null); }', 2, 3),
+        'identifiers': ('void f() { g(a, b, a); }', 3, 4),
+      };
+
+      for (final MapEntry<String, (String, int, int)> entry in cases.entries) {
+        final (String source, int unique, int total) = entry.value;
+
+        /// Verifies the operand counts for one kind of operand, including the callee `g`.
+        test('counts ${entry.key}', () {
+          final HalsteadResult result = analyzer.analyze(source);
+
+          expect(result.uniqueOperands, unique);
+          expect(result.totalOperands, total);
+        });
+      }
+    });
+
     /// More code must never reduce volume.
     test('volume grows as code grows', () {
       final HalsteadResult small = analyzer.analyze('int f(int a) => a + 1;');
