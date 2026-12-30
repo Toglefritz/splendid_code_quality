@@ -1,3 +1,5 @@
+## 1.2.1
+- Updated dependencies and performed routine package maintenance.
 ## 1.2.0
 
 - Added a shorter `code_quality` executable alongside `splendid_code_quality`, and updated usage text and README to use it.
